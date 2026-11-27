@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="928" height="1152" viewBox="0 0 928 1152">
+  <defs>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="5" stdDeviation="10" flood-color="#173D42" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <image href="gd-math-retargeting-art.jpeg" x="0" y="0" width="928" height="1152" preserveAspectRatio="xMidYMid slice"/>
+  <rect x="0" y="0" width="928" height="258" fill="#FAF8EF" fill-opacity="0.94"/>
+
+  <rect x="56" y="36" width="130" height="36" rx="18" fill="#DDEFEA"/>
+  <text x="121" y="60" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" letter-spacing="1.1" fill="#15545A">GD MATH</text>
+
+  <text x="56" y="128" font-family="DejaVu Sans, sans-serif" font-size="52" font-weight="700" fill="#173D42">Math made playful.</text>
+  <text x="58" y="172" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#36575A">Build math &amp; problem-solving skills through play.</text>
+  <text x="58" y="214" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" fill="#15545A">1,000+ game boards  ·  Ages 2–10</text>
+
+  <rect x="34" y="925" width="860" height="209" rx="28" fill="#FFFDF7" fill-opacity="0.98" stroke="#DCE8E2" stroke-width="2" filter="url(#shadow)"/>
+  <text x="58" y="960" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" letter-spacing="1.1" fill="#15545A">UNLOCK FULL ACCESS</text>
+
+  <text x="66" y="1000" font-family="DejaVu Sans, sans-serif" font-size="25" font-weight="700" fill="#173D42">₹300</text>
+  <text x="66" y="1022" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#496164">1 month</text>
+  <line x1="324" y1="978" x2="324" y2="1028" stroke="#D8E3DD" stroke-width="2"/>
+
+  <text x="369" y="1000" font-family="DejaVu Sans, sans-serif" font-size="25" font-weight="700" fill="#173D42">₹600</text>
+  <text x="369" y="1022" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#496164">6 months</text>
+  <line x1="625" y1="978" x2="625" y2="1028" stroke="#D8E3DD" stroke-width="2"/>
+
+  <text x="674" y="1000" font-family="DejaVu Sans, sans-serif" font-size="25" font-weight="700" fill="#173D42">₹1,200</text>
+  <text x="674" y="1022" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#496164">1 year</text>
+
+  <text x="58" y="1052" font-family="DejaVu Sans, sans-serif" font-size="14" fill="#36575A">Ad-free  ·  Parent controls  ·  Progress reports  ·  Multiple profiles</text>
+
+  <rect x="56" y="1070" width="315" height="48" rx="24" fill="#15545A"/>
+  <text x="213.5" y="1101" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF">Explore plans in GD Math</text>
+  <text x="393" y="1099" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#496164">See plan and billing details in app.</text>
+</svg>

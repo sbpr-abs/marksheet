@@ -1,0 +1,22 @@
+Campaign report
+October 25, 2026 - November 23, 2026
+Campaign status	Campaign	Budget	Budget name	Budget type	Currency code	Status	Status reasons	Optimization score	Campaign subtype	Campaign type	Bid strategy type	Conv. value / cost	Avg. target ROAS	Conv. value	TrueView avg. CPV	TrueView views	Impr.	Avg. CPM	Conversions	Conv. rate	Cost / conv.	Clicks	CTR	Cost	Conv. (Platform Comparable)	Conv. value / Cost (Platform Comparable)
+Paused	Test - GD Math - YouTube Video	50.00	 --	Daily	INR	Paused	campaign paused; campaign ended	 --	Efficient reach	Video	Target CPM	0.00	 --	0.00	0	0	0	0	0.00	0.00%	0.00	0	 --	0.00	0.00	0
+Enabled	Search-1	50.00	 --	Daily	INR	Eligible (Limited)	unknown	92.69	Standard	Search	Target ROAS	0.00	 --	0.00	0	0	0	0	0.00	0.00%	0.00	0	 --	0.00	0.00	0
+Enabled	PurchaseTargeting	50.00	 --	Daily	INR	Eligible (Limited)	app campaigns have overlapping traffic	83.92	App installs	App	Target ROAS	0.91	126.00%	48.00	0	0	10,523	5.02	48.00	18.60%	1.10	258	2.45%	52.77	0.00	0.00
+Removed	Video Conversions - 2025-02-05	500.00	 --	Daily	INR	Removed	campaign removed; All ads paused	 --	Drive conversions	Video	Target CPA	0.00	 --	0.00	0	0	0	0	0.00	0.00%	0.00	0	 --	0.00	0.00	0
+Paused	Test - GD Math - Multimedia	48.00	 --	Daily	INR	Paused	campaign paused	 --	Standard	Performance Max	Target CPA	0.00	 --	0.00	0	0	0	0	0.00	0.00%	0.00	0	 --	0.00	0.00	0
+Paused	GD Math - YouTube Bumper	3000.00	 --	Campaign Total	INR	Paused	campaign paused; campaign ended	 --	Efficient reach	Video	Target CPM	0.00	 --	0.00	0	0	0	0	0.00	0.00%	0.00	0	 --	0.00	0.00	0
+Paused	Demand Gen - 2025-02-05	5000.00	 --	Daily	INR	Paused	campaign paused	 --	Standard	Demand Gen	Maximize clicks	0.00	 --	0.00	0	0	0	0	0.00	0.00%	0.00	0	 --	0.00	0.00	0
+Paused	Channel Placement - 2025-02-07	500.00	 --	Campaign Total	INR	Paused	campaign paused; campaign ended	 --	Video views	Video	Target CPV	0.00	 --	0.00	0	0	0	0	0.00	0.00%	0.00	0	 --	0.00	0.00	0
+Removed	Campaign #1	10.00	 --	Daily	INR	Removed	campaign removed; most asset groups under review	 --	Standard	Performance Max	Maximize Conversion Value	0.00	 --	0.00	0	0	0	0	0.00	0.00%	0.00	0	 --	0.00	0.00	0
+Enabled	Demand Gen - 2026-11-13	2500.00	 --	Daily	INR	Eligible		88.44	Standard	Demand Gen	Maximize Conversions	0.00	 --	0.00	0.56	22,408	129,249	97.43	0.00	0.00%	0.00	7,891	6.11%	12592.19	0.00	0.00
+Paused	YTA - 2025-02-08	1000.00	 --	Campaign Total	INR	Paused	campaign paused; campaign ended	 --	Video views	Video	Maximum CPV	0.00	 --	0.00	0	0	0	0	0.00	0.00%	0.00	0	 --	0.00	0.00	0
+Enabled	GDM AP 1	50.00	 --	Daily	INR	Eligible (Limited)	limited by budget; app campaigns have overlapping traffic	82.76	App installs	App	Target CPA	0.63	 --	953.00	0.01	1	138,953	10.90	953.00	24.45%	1.59	3,896	2.80%	1513.94	0.00	0.00
+Total: Campaigns	 --	 --	 --	 --	INR	 --		 --	Standard	 --	 --	0.07	 --	1,001.00	0.56	22,409	278,725	50.80	1,001.00	2.64%	14.14	12,045	4.32%	14158.90	0.00	0.00
+Total: Account					INR							0.07	 --	1,001.00	0.56	22,409	278,725	50.80	1,001.00	2.64%	14.14	12,045	4.32%	14158.90	0.00	0.00
+Total: Video					INR					Video		0.00	 --	0.00	0	0	0	0	0.00	0.00%	0.00	0	 --	0.00	0.00	0
+Total: App					INR					App		0.64	 --	1,001.00	0.09	1	149,476	10.48	1,001.00	24.09%	1.57	4,154	2.78%	1566.71	0.00	0.00
+Total: Search					INR					Search		0.00	 --	0.00	0	0	0	0	0.00	0.00%	0.00	0	 --	0.00	0.00	0
+Total: Demand Gen					INR					Demand Gen		0.00	 --	0.00	0.56	22,408	129,249	97.43	0.00	0.00%	0.00	7,891	6.11%	12592.19	0.00	0.00
+Total: Performance Max					INR					Performance Max		0.00	 --	0.00	0	0	0	0	0.00	0.00%	0.00	0	 --	0.00	0.00	0
